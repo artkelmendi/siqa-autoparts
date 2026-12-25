@@ -1,0 +1,10 @@
+:HL["/siqa-autoparts/_next/static/chunks/1ztqh0nxk3ca0.css","style"]
+:HL["/siqa-autoparts/_next/static/media/068feab4deafcd0f-s.p.0_kz_z3o_slvt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/siqa-autoparts/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/siqa-autoparts/_next/static/chunks/2dd7bt9xsxp40.css","style"]
+:HL["/siqa-autoparts/_next/static/chunks/2ahvb0lyb4i6u.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"marka","t":"d","k":"mazda","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"veturat","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(shop)","h":262144,"c":"$Q2"}]]
+0:{"b":"jUJMtQwMFQjoU_3iku3vY","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

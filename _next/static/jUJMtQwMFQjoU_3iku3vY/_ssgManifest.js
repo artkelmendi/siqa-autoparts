@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fpjeset\u002F[slug]","\u002Fveturat\u002F[marka]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
